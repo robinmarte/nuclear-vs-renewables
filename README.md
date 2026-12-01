@@ -14,10 +14,21 @@
 
 ## Findings
 
-<!-- FILL FROM data/summary.csv AFTER THE REAL EIA RUN. Do not publish until these are real numbers. -->
-- **New York:** …
-- **Illinois:** …
-- **Iowa:** …
+EIA annual data, 2001–2025, electric power sector.
+
+| State | Nuclear share, 2001 → 2025 | Renewable share, 2001 → 2025 | Renewables passed nuclear |
+|---|---|---|---|
+| New York | 29% → 22% | 16% → 28% | 2021 |
+| Illinois | 52% → 52% | under 0.1% → 17% | Not yet |
+| Iowa | 10% → 0% | 3% → 64% | 2009 |
+
+- **New York: renewables passed nuclear mostly because nuclear fell.** Nuclear output dropped from 44.9 to 28.4 million MWh between 2019 and 2025 as Indian Point closed. Renewables barely moved over the same years (35.5 → 36.2): wind and solar more than doubled, from 5.0 to 11.4, but hydro slipped from 30.6 to 24.9.
+- **Illinois: nuclear held steady while renewables were added on top.** Nuclear stayed between about 91 and 100 million MWh every year, still half the state's power. Wind and solar grew from almost nothing to 31.8 million MWh, and solar alone went from 0.5 to 6.7 since 2021.
+- **Iowa: wind replaced the state's only nuclear plant several times over.** Wind passed nuclear in 2009. In 2019, the plant's last full year, wind already produced about five times as much, and by 2025 wind alone supplied 43.6 million MWh, 60% of the state's generation.
+- **The takeaway:** "renewables passed nuclear" can mean renewables grew (Iowa) or nuclear shrank (New York). Share charts alone hide which one happened, so the analysis looks at both output and share.
+
+![Share of generation](charts/share_of_generation.png)
+![Renewable mix, 2025](charts/renewable_mix_latest.png)
 
 ## Approach
 
